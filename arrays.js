@@ -87,6 +87,9 @@ const clientes = [
 
 const emailsAtivos = clientes.filter(cliente => cliente.ativo).map(cliente => cliente.email);
 
+console.log(emailsAtivos);
+
+
 //Exercício 9
 
 const carrinho = [
